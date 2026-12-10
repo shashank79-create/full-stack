@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8e2de2"/><stop offset="1" stop-color="#f093fb"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#s)"/>
+<circle cx="610" cy="170" r="70" fill="#ffd6e8"/>
+<path d="M0 420 L160 260 L300 380 L460 220 L640 400 L800 300 L800 600 L0 600Z" fill="#3b0a57" opacity=".85"/>
+<path d="M0 500 Q200 430 400 490 T800 470 L800 600 L0 600Z" fill="#3b0a57"/>
+<text x="40" y="570" font-family="Verdana" font-size="34" fill="#fff">Purple Dusk</text>
+</svg>
