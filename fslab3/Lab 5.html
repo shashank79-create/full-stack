@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Lab 5</title>
+  <style>
+    button {
+      background-color: orange;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      font-size: 16px;
+      transition: background-color 0.3s;
+    }
+    button:hover {
+      background-color: purple;
+    }
+    @keyframes rotate {
+      from {
+        transform: rotate(0deg);
+      }
+      to {
+        transform: rotate(360deg);
+      }
+    }
+    .square {
+      width: 80px;
+      height: 80px;
+      background-color: red;
+      margin: 50px;
+      animation: rotate 2s linear infinite;
+    }
+  </style>
+</head>
+<body>
+  <h2>Transition</h2>
+  <button>Hover Me</button>
+  <h2>Animation</h2>
+  <div class="square"></div>
+</body>
+</html>
