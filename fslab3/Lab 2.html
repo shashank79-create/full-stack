@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Lab 2</title>
+  <style>
+    .box {
+      width: 150px;
+      height: 80px;
+      background-color: lavender;
+      padding: 10px;
+      margin: 15px;
+    }
+    .b1 {
+      border: 3px solid red;
+    }
+    .b2 {
+      border: 3px solid green;
+    }
+    .b3 {
+      border: 3px solid blue;
+    }
+    .block {
+      display: block;
+      background-color: lightpink;
+      margin: 5px;
+    }
+    .inline {
+      display: inline;
+      background-color: lightgreen;
+      margin: 5px;
+    }
+    .inline-block {
+      display: inline-block;
+    }
+    .round1 {
+      border-radius: 10px;
+    }
+    .round2 {
+      border-radius: 50%;
+    }
+    .content {
+      box-sizing: content-box;
+      width: 200px;
+      padding: 20px;
+      border: 5px solid black;
+      background-color: khaki;
+      margin: 10px;
+    }
+    .border {
+      box-sizing: border-box;
+      width: 200px;
+      padding: 20px;
+      border: 5px solid black;
+      background-color: lightcyan;
+      margin: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h2>Three Boxes (default)</h2>
+  <div class="box b1">Box 1</div>
+  <div class="box b2">Box 2</div>
+  <div class="box b3">Box 3</div>
+
+  <h2>Display Block</h2>
+  <div class="block">Block 1</div>
+  <div class="block">Block 2</div>
+
+  <h2>Display Inline</h2>
+  <div class="inline">Inline 1</div>
+  <div class="inline">Inline 2</div>
+
+  <h2>Display Inline-block</h2>
+  <div class="box b1 inline-block">Box 1</div>
+  <div class="box b2 inline-block round1">Box 2</div>
+  <div class="box b3 inline-block round2">Box 3</div>
+
+  <h2>Box Sizing</h2>
+  <div class="content">content-box</div>
+  <div class="border">border-box</div>
+</body>
+</html>
