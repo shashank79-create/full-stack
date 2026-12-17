@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Lab 1</title>
+  <style>
+    p {
+      color: darkgreen;
+    }
+    #box {
+      border: 2px solid blue;
+      background-color: lightyellow;
+      padding: 10px;
+    }
+    .fruit {
+      color: orange;
+    }
+    .veg {
+      color: brown;
+      font-weight: bold;
+    }
+    a[href*="http"] {
+      color: red;
+    }
+    a:hover {
+      background-color: yellow;
+    }
+    p::first-letter {
+      font-size: 28px;
+      color: blue;
+    }
+    li:nth-child(even) {
+      background-color: lightgray;
+    }
+    h2::before {
+      content: ">> ";
+      color: red;
+    }
+  </style>
+</head>
+<body>
+  <h1>CSS Selectors</h1>
+  <p>This page shows different types of CSS selectors.</p>
+  <div id="box">
+    <h2>My Div</h2>
+    <p>This div is styled using its id.</p>
+  </div>
+  <h2>Shopping List</h2>
+  <ul>
+    <li class="fruit">Apple</li>
+    <li class="fruit">Mango</li>
+    <li class="veg">Carrot</li>
+    <li class="veg">Tomato</li>
+    <li class="fruit">Banana</li>
+    <li class="veg">Potato</li>
+  </ul>
+  <h3>Links</h3>
+  <a href="https://www.youtube.com">YouTube</a><br>
+  <a href="https://www.github.com">GitHub</a><br>
+  <a href="Lab 0.html">Lab 0</a>
+</body>
+</html>
