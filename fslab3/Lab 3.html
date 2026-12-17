@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Lab 3</title>
+  <style>
+    body {
+      margin: 0;
+    }
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background-color: teal;
+      color: white;
+      padding: 10px;
+      z-index: 1;
+    }
+    .main {
+      margin-top: 70px;
+      padding: 10px;
+    }
+    .static {
+      position: static;
+      background-color: khaki;
+      width: 120px;
+      padding: 10px;
+      margin: 5px;
+    }
+    .relative {
+      position: relative;
+      top: 20px;
+      left: 40px;
+      background-color: lightskyblue;
+      width: 120px;
+      padding: 10px;
+      margin: 5px;
+    }
+    .pic {
+      float: left;
+      width: 200px;
+      margin-right: 15px;
+    }
+    .clear {
+      clear: both;
+    }
+    .container {
+      position: relative;
+      height: 200px;
+      border: 1px solid black;
+      margin-top: 20px;
+    }
+    .sidebar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 150px;
+      height: 200px;
+      background-color: lightgray;
+    }
+    .content {
+      margin-left: 160px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>My Fixed Header</h2>
+  </header>
+
+  <div class="main">
+    <h3>Static and Relative</h3>
+    <div class="static">Static Box</div>
+    <div class="relative">Relative Box</div>
+    <div class="static">Static Box</div>
+
+    <h3>Float</h3>
+    <img class="pic" src="images/coffee.jpg" alt="coffee">
+    <p>This image is floated to the left so the text comes on its right side.
+    This is some more text to show how the text wraps around the image.
+    Float is used to place images next to text in a web page.</p>
+    <div class="clear"></div>
+
+    <h3>Two Column Layout</h3>
+    <div class="container">
+      <div class="sidebar">
+        <p>Home</p>
+        <p>About</p>
+        <p>Contact</p>
+      </div>
+      <div class="content">
+        <p>This is the content area. The sidebar uses position absolute.</p>
+      </div>
+    </div>
+
+    <h3>Scroll Down</h3>
+    <p>The header stays at the top when we scroll.</p>
+    <p>Line 1</p>
+    <p>Line 2</p>
+    <p>Line 3</p>
+    <p>Line 4</p>
+    <p>Line 5</p>
+    <p>Line 6</p>
+    <p>Line 7</p>
+    <p>Line 8</p>
+  </div>
+</body>
+</html>
